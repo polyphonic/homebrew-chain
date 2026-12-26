@@ -2,9 +2,9 @@
 class Tap < Formula
   desc "Manage Keychain and KeePass vaults from the terminal"
   homepage "https://github.com/polyphonic/chain"
-  url "https://registry.npmjs.org/chain/-/chain-0.5.0-beta.1.tgz"
-  version "0.5.0-beta.1"
-  sha256 "09b7777d0a89058d49937b401157e506153ad77e551c65c0a7dd38fe88efd18d"
+  url "https://registry.npmjs.org/chain/-/chain-0.5.0-beta.2.tgz"
+  version "0.5.0-beta.2"
+  sha256 "167c28db09deb7c0784747f2781160c0f5b4e5b59f593d949ddcd76f6143296c"
   license "GPL-3.0-only"
 
   depends_on arch: :arm64
